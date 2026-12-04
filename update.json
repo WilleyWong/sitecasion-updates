@@ -1,9 +1,9 @@
 {
-  "version": "0.3.29",
-  "version_code": 1035,
-  "apk_url": "https://github.com/WilleyWong/sitecasion-updates/releases/download/v0.3.29/LotUp-designer-0.3.29.apk",
-  "sha256": "55dbd4f6b40c7a023c55b5a03d5ed3e061137b5fbfb0a76eafd27db2cc8a6cd9",
+  "version": "0.3.30",
+  "version_code": 1036,
+  "apk_url": "https://github.com/WilleyWong/sitecasion-updates/releases/download/v0.3.30/LotUp-0.3.30.apk",
+  "sha256": "ce5afd40511ef14b9641549fa2f03d81b25432d571355057dda6df4b3aa74fc1",
   "notes": "LotUp · RU / EN",
-  "notes_ru": "Русский и английский интерфейс. Исправления фото, форм, навигации и обновлений.",
-  "notes_en": "Russian and English interface. Photo, form, navigation and update fixes."
+  "notes_ru": "Проверка синхронизации на тестовых данных. Ваш склад не меняется.",
+  "notes_en": "Adds a sync check using sample data. Your stock is unchanged."
 }
