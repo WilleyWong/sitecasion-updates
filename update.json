@@ -1,9 +1,9 @@
 {
-  "version": "0.3.30",
-  "version_code": 1036,
-  "apk_url": "https://github.com/WilleyWong/sitecasion-updates/releases/download/v0.3.30/LotUp-0.3.30.apk",
-  "sha256": "ce5afd40511ef14b9641549fa2f03d81b25432d571355057dda6df4b3aa74fc1",
+  "version": "0.3.31",
+  "version_code": 1037,
+  "apk_url": "https://github.com/WilleyWong/sitecasion-updates/releases/download/v0.3.31/LotUp-0.3.31.apk",
+  "sha256": "38f016b81b4047aec7c227549111fadb09acda5e16241543b67ab618d96d234e",
   "notes": "LotUp · RU / EN",
-  "notes_ru": "Проверка синхронизации на тестовых данных. Ваш склад не меняется.",
-  "notes_en": "Adds a sync check using sample data. Your stock is unchanged."
+  "notes_ru": "Исправление запуска Android. Существующий склад сохраняется.",
+  "notes_en": "Fixes Android startup compatibility. Existing inventory is retained."
 }
