@@ -1,9 +1,9 @@
 {
-  "version": "0.3.34",
-  "version_code": 1040,
-  "apk_url": "https://github.com/WilleyWong/sitecasion-updates/releases/download/v0.3.34/LotUp-0.3.34.apk",
-  "sha256": "3716e44ae5f6cc53cdb94bd4b72b4e3f521459b2e82a6a0c0120f5a5f9000fbb",
+  "version": "0.3.36",
+  "version_code": 1042,
+  "apk_url": "https://github.com/WilleyWong/sitecasion-updates/releases/download/v0.3.36/LotUp-0.3.36.apk",
+  "sha256": "fe7f1b497d244db3eba1a75b8671b2975d0dc872fde1c1c03362e44181e64a94",
   "notes": "LotUp · RU / EN",
-  "notes_ru": "Исправление сохранения синхронизированных фото на Android и более понятные сообщения об ошибках.",
-  "notes_en": "More compatible photo placement on Android and clearer home sync errors."
+  "notes_ru": "Надёжнее синхронизация склада, фото и продаж. Исправлены ввод суммы, клавиатура и календарь; добавлены быстрый поиск продажи и восстановление незавершённых групп фото.",
+  "notes_en": "Safer stock, photo and sale sync. Improved money input, keyboard and calendar; added quick sale search and recovery of unfinished photo groups."
 }
