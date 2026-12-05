@@ -1,9 +1,9 @@
 {
-  "version": "0.3.31",
-  "version_code": 1037,
-  "apk_url": "https://github.com/WilleyWong/sitecasion-updates/releases/download/v0.3.31/LotUp-0.3.31.apk",
-  "sha256": "38f016b81b4047aec7c227549111fadb09acda5e16241543b67ab618d96d234e",
+  "version": "0.3.33",
+  "version_code": 1039,
+  "apk_url": "https://github.com/WilleyWong/sitecasion-updates/releases/download/v0.3.33/LotUp-0.3.33.apk",
+  "sha256": "485ced593b33d00c16662e4bff166b459becf0eb70cb055a904d31defb4694c0",
   "notes": "LotUp · RU / EN",
-  "notes_ru": "Исправление запуска Android. Существующий склад сохраняется.",
-  "notes_en": "Fixes Android startup compatibility. Existing inventory is retained."
+  "notes_ru": "Домашний склад: двусторонний обмен товарами, фото, закупками и финансами через домашний ПК. Рабочий склад не заменяется.",
+  "notes_en": "Home warehouse: two-way stock, photo, purchase and ledger sync over the home PC. Existing local data is not replaced."
 }
