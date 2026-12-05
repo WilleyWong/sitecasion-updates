@@ -1,9 +1,9 @@
 {
-  "version": "0.3.36",
-  "version_code": 1042,
-  "apk_url": "https://github.com/WilleyWong/sitecasion-updates/releases/download/v0.3.36/LotUp-0.3.36.apk",
-  "sha256": "fe7f1b497d244db3eba1a75b8671b2975d0dc872fde1c1c03362e44181e64a94",
+  "version": "0.3.37",
+  "version_code": 1043,
+  "apk_url": "https://github.com/WilleyWong/sitecasion-updates/releases/download/v0.3.37/LotUp-0.3.37.apk",
+  "sha256": "bf4c3edc33cc61513adab8f44f2bb6eccb9bd3fc933abcabeac187141f171120",
   "notes": "LotUp · RU / EN",
-  "notes_ru": "Надёжнее синхронизация склада, фото и продаж. Исправлены ввод суммы, клавиатура и календарь; добавлены быстрый поиск продажи и восстановление незавершённых групп фото.",
-  "notes_en": "Safer stock, photo and sale sync. Improved money input, keyboard and calendar; added quick sale search and recovery of unfinished photo groups."
+  "notes_ru": "Окно конфликта показывает обе версии целиком. При сохранении версии телефона уже записанная продажа, расход и фото передаются вместе.",
+  "notes_en": "Conflict review shows both versions in full. Keeping the phone version preserves the existing sale, expense and photos together."
 }
