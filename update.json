@@ -1,9 +1,9 @@
 {
-  "version": "0.3.43",
-  "version_code": 1049,
-  "apk_url": "https://github.com/WilleyWong/sitecasion-updates/releases/download/v0.3.43/LotUp-0.3.43.apk",
-  "sha256": "b469273ad2a4f598fc66ff36af96d9a774492bc60ff37e4c2031fae888cc109a",
+  "version": "0.3.44",
+  "version_code": 1050,
+  "apk_url": "https://github.com/WilleyWong/sitecasion-updates/releases/download/v0.3.44/LotUp-0.3.44.apk",
+  "sha256": "73a8f83b2ee382250b205b421d192f78842d2658910b7510cd063b0c28f21c7d",
   "notes": "LotUp · RU / EN",
-  "notes_ru": "Подтверждённое сервером удаление можно обработать, даже если не удалось отправить другое изменение. Неотправленные правки остаются в очереди.",
-  "notes_en": "Server-confirmed deletion history can be reconciled even when an unrelated upload fails. Unsent changes are kept."
+  "notes_ru": "Синхронизация больше не застревает из-за отменённой продажи товара, который уже удалён и на телефоне, и на сервере. Другие правки остаются в очереди.",
+  "notes_en": "Sync can recover queued edits to an item already deleted locally and on the server. Unrelated changes remain in the queue."
 }
