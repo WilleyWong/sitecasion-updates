@@ -1,9 +1,9 @@
 {
-  "version": "0.3.38",
-  "version_code": 1044,
-  "apk_url": "https://github.com/WilleyWong/sitecasion-updates/releases/download/v0.3.38/LotUp-0.3.38.apk",
-  "sha256": "cb210a1215001c9de81313cef22aa4ac779c2bcb9a9a73a643dbde15112ea68a",
+  "version": "0.3.39",
+  "version_code": 1045,
+  "apk_url": "https://github.com/WilleyWong/sitecasion-updates/releases/download/v0.3.39/LotUp-0.3.39.apk",
+  "sha256": "855da8971c5c53948ecb3b58c60163ce42243c476d85ceecc3b5f78e576f8cfb",
   "notes": "LotUp · RU / EN",
-  "notes_ru": "LotUp сам находит новые обновления и открывает установку Android. Синхронизация при открытом приложении идёт без кнопок; старая копия закупки больше не блокирует последующую продажу. Синхронизация при полностью закрытом приложении ещё не включена.",
-  "notes_en": "LotUp checks for updates automatically and opens the Android installer. While LotUp is open, sync runs without tapping a button, and stale purchase copies no longer block later sales. Sync with LotUp fully closed is not enabled yet."
+  "notes_ru": "Исправлен конфликт, из-за которого продажа и исправленная закупочная цена оставались на телефоне. После выбора своих данных LotUp отправляет карточку, фото и связанные записи вместе. Обновление сохраняет склад и привязку к домашнему серверу.",
+  "notes_en": "Fixed a conflict that could leave a sale and its corrected purchase price stuck on the phone. After you choose to keep your data, LotUp sends the item, photo and linked records together. The update preserves your warehouse and home server pairing."
 }
