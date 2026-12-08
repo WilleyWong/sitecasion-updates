@@ -1,9 +1,9 @@
 {
-  "version": "0.3.40",
-  "version_code": 1046,
-  "apk_url": "https://github.com/WilleyWong/sitecasion-updates/releases/download/v0.3.40/LotUp-0.3.40.apk",
-  "sha256": "317a2308b1b21cd098ec0e6dc15395ad74ab3fa45d2bc7d3f1278593eac12352",
+  "version": "0.3.41",
+  "version_code": 1047,
+  "apk_url": "https://github.com/WilleyWong/sitecasion-updates/releases/download/v0.3.41/LotUp-0.3.41.apk",
+  "sha256": "0588d6a83acc3ebb48d44c4b670b906c4f5380d4365e1e9e980cd2081986dc75",
   "notes": "LotUp · RU / EN",
-  "notes_ru": "Синхронизация пропускает старые версии уже удалённых карточек, только если удаление подтверждено сервером. Неприменённые операции сохраняются, а причины ошибок показаны отдельно.",
-  "notes_en": "Sync skips obsolete versions of deleted items only when the server confirms deletion. Unapplied operations are kept, and error reasons are shown separately."
+  "notes_ru": "Исправлена повторная обработка отменённых продаж: если правильная продажа уже совпадает с подтверждённой на сервере, LotUp не возвращает старый доход.",
+  "notes_en": "Sync no longer restores outdated income after an undo and resale when the current item and ledger match the server."
 }
