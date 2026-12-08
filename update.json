@@ -1,9 +1,9 @@
 {
-  "version": "0.3.42",
-  "version_code": 1048,
-  "apk_url": "https://github.com/WilleyWong/sitecasion-updates/releases/download/v0.3.42/LotUp-0.3.42.apk",
-  "sha256": "cf470194327ec5c4bd935a3faccf3c22d8e247e0095cc1628890b75dc198fec3",
+  "version": "0.3.43",
+  "version_code": 1049,
+  "apk_url": "https://github.com/WilleyWong/sitecasion-updates/releases/download/v0.3.43/LotUp-0.3.43.apk",
+  "sha256": "b469273ad2a4f598fc66ff36af96d9a774492bc60ff37e4c2031fae888cc109a",
   "notes": "LotUp · RU / EN",
-  "notes_ru": "В окне «Домашний склад» появился журнал синхронизации: номер операции, этап, таблица и причина отказа без личных данных. Журнал не изменяет склад.",
-  "notes_en": "The home warehouse now shows a sync log with the operation sequence, stage, affected table and failure reason without personal data. The log does not edit your warehouse."
+  "notes_ru": "Подтверждённое сервером удаление можно обработать, даже если не удалось отправить другое изменение. Неотправленные правки остаются в очереди.",
+  "notes_en": "Server-confirmed deletion history can be reconciled even when an unrelated upload fails. Unsent changes are kept."
 }
