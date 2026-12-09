@@ -1,9 +1,9 @@
 {
-  "version": "0.3.44",
-  "version_code": 1050,
-  "apk_url": "https://github.com/WilleyWong/sitecasion-updates/releases/download/v0.3.44/LotUp-0.3.44.apk",
-  "sha256": "73a8f83b2ee382250b205b421d192f78842d2658910b7510cd063b0c28f21c7d",
+  "version": "0.3.45",
+  "version_code": 1051,
+  "apk_url": "https://github.com/WilleyWong/sitecasion-updates/releases/download/v0.3.45/LotUp-0.3.45.apk",
+  "sha256": "5b1c68d56242cd8998c2108dc5a1136daef66d829939232bffac17b7133d86f0",
   "notes": "LotUp · RU / EN",
-  "notes_ru": "Синхронизация больше не застревает из-за отменённой продажи товара, который уже удалён и на телефоне, и на сервере. Другие правки остаются в очереди.",
-  "notes_en": "Sync can recover queued edits to an item already deleted locally and on the server. Unrelated changes remain in the queue."
+  "notes_ru": "Быстрые закупки и «Следующий товар», поиск и продажа со склада, исправления клавиатуры и небольших экранов.",
+  "notes_en": "Faster purchase capture and Next item, stock search and sales improvements, and keyboard and small-screen fixes."
 }
