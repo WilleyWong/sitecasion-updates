@@ -1,9 +1,9 @@
 {
-  "version": "0.3.48",
-  "version_code": 1054,
-  "apk_url": "https://github.com/WilleyWong/sitecasion-updates/releases/download/v0.3.48/LotUp-0.3.48.apk",
-  "sha256": "5468717d2f30e7cea5cf3ac29af1b17f46ccd6480e7b36d0b58cc89606141e0b",
+  "version": "0.3.49",
+  "version_code": 1055,
+  "apk_url": "https://github.com/WilleyWong/sitecasion-updates/releases/download/v0.3.49/LotUp-0.3.49.apk",
+  "sha256": "51586409ecf75f7f5a1f530feedfb8f835173ed1e8624bbfbcb4b6514dd5adbf",
   "notes": "LotUp · RU / EN",
-  "notes_ru": "Исправлено повторное предложение обновления после установки. Включено исправление зависания интерфейса при домашней синхронизации.",
-  "notes_en": "Fixes the repeated update prompt after installation and includes the home sync responsiveness fix."
+  "notes_ru": "Тап по пустому месту закрывает клавиатуру, не стирая текст. Поиск и кнопки работают с первого нажатия.",
+  "notes_en": "Tap outside a text field to hide the keyboard without clearing text; buttons still respond on the first tap."
 }
