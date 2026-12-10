@@ -1,9 +1,9 @@
 {
-  "version": "0.3.47",
-  "version_code": 1053,
-  "apk_url": "https://github.com/WilleyWong/sitecasion-updates/releases/download/v0.3.47/LotUp-0.3.47.apk",
-  "sha256": "1842f80c1ab00204a0edcf821b18b90a8d3f49fa2a6e809c59881b818bb94716",
+  "version": "0.3.48",
+  "version_code": 1054,
+  "apk_url": "https://github.com/WilleyWong/sitecasion-updates/releases/download/v0.3.48/LotUp-0.3.48.apk",
+  "sha256": "5468717d2f30e7cea5cf3ac29af1b17f46ccd6480e7b36d0b58cc89606141e0b",
   "notes": "LotUp · RU / EN",
-  "notes_ru": "Домашняя синхронизация не блокирует интерфейс, пока сервер отвечает. Повторные нажатия больше не открывают несколько окон выбора категории.",
-  "notes_en": "Home sync no longer waits on the response in the interface. Repeated taps do not open duplicate category pickers."
+  "notes_ru": "Исправлено повторное предложение обновления после установки. Включено исправление зависания интерфейса при домашней синхронизации.",
+  "notes_en": "Fixes the repeated update prompt after installation and includes the home sync responsiveness fix."
 }
