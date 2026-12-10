@@ -1,9 +1,9 @@
 {
-  "version": "0.3.46",
-  "version_code": 1052,
-  "apk_url": "https://github.com/WilleyWong/sitecasion-updates/releases/download/v0.3.46/LotUp-0.3.46.apk",
-  "sha256": "c56471e54a3373b3c85ee167aee0fe7489e5a14a06d5d985ee464846d6a6dfc7",
+  "version": "0.3.47",
+  "version_code": 1053,
+  "apk_url": "https://github.com/WilleyWong/sitecasion-updates/releases/download/v0.3.47/LotUp-0.3.47.apk",
+  "sha256": "1842f80c1ab00204a0edcf821b18b90a8d3f49fa2a6e809c59881b818bb94716",
   "notes": "LotUp · RU / EN",
-  "notes_ru": "Быстрее открываются склад, закупки и раздел ПК. Фото и сохранение товара меньше нагружают интерфейс.",
-  "notes_en": "Faster loading in Stock, Purchases and PCs. Less work on the interface while preparing photos and saving stock."
+  "notes_ru": "Домашняя синхронизация не блокирует интерфейс, пока сервер отвечает. Повторные нажатия больше не открывают несколько окон выбора категории.",
+  "notes_en": "Home sync no longer waits on the response in the interface. Repeated taps do not open duplicate category pickers."
 }
