@@ -1,9 +1,9 @@
 {
-  "version": "0.3.49",
-  "version_code": 1055,
-  "apk_url": "https://github.com/WilleyWong/sitecasion-updates/releases/download/v0.3.49/LotUp-0.3.49.apk",
-  "sha256": "51586409ecf75f7f5a1f530feedfb8f835173ed1e8624bbfbcb4b6514dd5adbf",
+  "version": "0.3.50",
+  "version_code": 1056,
+  "apk_url": "https://github.com/WilleyWong/sitecasion-updates/releases/download/v0.3.50/LotUp-0.3.50.apk",
+  "sha256": "980039708ad50ebb75ddd8159a24e13735f0a29c04f2ce8f59de08223ca6579c",
   "notes": "LotUp · RU / EN",
-  "notes_ru": "Тап по пустому месту закрывает клавиатуру, не стирая текст. Поиск и кнопки работают с первого нажатия.",
-  "notes_en": "Tap outside a text field to hide the keyboard without clearing text; buttons still respond on the first tap."
+  "notes_ru": "Плавнее прокрутка склада, быстрее подготовка фото при добавлении товара. Главная и закупки остаются отзывчивыми во время синхронизации.",
+  "notes_en": "Smoother inventory scrolling and faster photo preparation when adding items. Home and Purchases stay responsive during sync."
 }
