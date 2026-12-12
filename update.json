@@ -1,9 +1,9 @@
 {
-  "version": "0.3.50",
-  "version_code": 1056,
-  "apk_url": "https://github.com/WilleyWong/sitecasion-updates/releases/download/v0.3.50/LotUp-0.3.50.apk",
-  "sha256": "980039708ad50ebb75ddd8159a24e13735f0a29c04f2ce8f59de08223ca6579c",
+  "version": "0.3.51",
+  "version_code": 1057,
+  "apk_url": "https://github.com/WilleyWong/sitecasion-updates/releases/download/v0.3.51/LotUp-0.3.51.apk",
+  "sha256": "c7823cd2afdc28772caf8b1e73056bd5793a51c6cbf28bb1187dae0a1d7b8826",
   "notes": "LotUp · RU / EN",
-  "notes_ru": "Плавнее прокрутка склада, быстрее подготовка фото при добавлении товара. Главная и закупки остаются отзывчивыми во время синхронизации.",
-  "notes_en": "Smoother inventory scrolling and faster photo preparation when adding items. Home and Purchases stay responsive during sync."
+  "notes_ru": "В «Домашнем складе» можно изменить подключение без сброса данных, ID телефона и истории синхронизации. «Домашний ПК» переименован в «Домашний сервер».",
+  "notes_en": "Change the Home Warehouse connection without resetting stock, device identity or sync history."
 }
