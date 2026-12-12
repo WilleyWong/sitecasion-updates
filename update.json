@@ -1,9 +1,9 @@
 {
-  "version": "0.3.51",
-  "version_code": 1057,
-  "apk_url": "https://github.com/WilleyWong/sitecasion-updates/releases/download/v0.3.51/LotUp-0.3.51.apk",
-  "sha256": "c7823cd2afdc28772caf8b1e73056bd5793a51c6cbf28bb1187dae0a1d7b8826",
+  "version": "0.3.52",
+  "version_code": 1058,
+  "apk_url": "https://github.com/WilleyWong/sitecasion-updates/releases/download/v0.3.52/LotUp-0.3.52.apk",
+  "sha256": "63154649acaacf45e50544f2c254175d0cd9061dca6fb0ad49cae5128bda000d",
   "notes": "LotUp · RU / EN",
-  "notes_ru": "В «Домашнем складе» можно изменить подключение без сброса данных, ID телефона и истории синхронизации. «Домашний ПК» переименован в «Домашний сервер».",
-  "notes_en": "Change the Home Warehouse connection without resetting stock, device identity or sync history."
+  "notes_ru": "В «Закупках» камера повторно запускает предпросмотр после сбоя. Карточки, добавленные Вилли, помечаются отдельно от продажи. Для авторазбора нужен обновлённый сервер LotUp и новые версии на обоих телефонах.",
+  "notes_en": "Purchase camera recovery and Willy review badges. Automatic intake requires the updated LotUp server and both phones."
 }
