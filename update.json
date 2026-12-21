@@ -1,9 +1,9 @@
 {
-  "sha256": "2534cf84900f19c1f8a6d8e2077c912a657f1b7a1fd9ebbd7d23ffba9fe72808",
-  "version_code": 1063,
-  "apk_url": "https://github.com/WilleyWong/sitecasion-updates/releases/download/v0.3.57/LotUp-0.3.57.apk",
-  "version": "0.3.57",
-  "notes_ru": "Подтверждённый старый черновик с того же телефона больше не создаёт конфликт, если готовая закупка уже сохранена и ждёт отправки.",
-  "notes_en": "An acknowledged older draft from the same phone no longer creates a conflict when the completed purchase is already saved and queued.",
-  "notes": "LotUp · RU / EN"
+  "notes": "LotUp · RU / EN",
+  "version": "0.3.58",
+  "notes_en": "Unfinished quick purchases remain drafts. Safely recover drafts stuck in sync and open the diagnostic log directly from a conflict.",
+  "notes_ru": "Незавершённые быстрые закупки остаются черновиками. Исправлено безопасное восстановление зависших черновиков. Журнал доступен прямо из окна конфликта.",
+  "sha256": "0b26567cc8e7139baee266562a3369074de9ab652c1115fb081ab104d90fc3a6",
+  "apk_url": "https://github.com/WilleyWong/sitecasion-updates/releases/download/v0.3.58/LotUp-0.3.58.apk",
+  "version_code": 1064
 }
