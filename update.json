@@ -1,9 +1,9 @@
 {
-  "apk_url": "https://github.com/WilleyWong/sitecasion-updates/releases/download/v0.3.54/LotUp-0.3.54.apk",
-  "sha256": "69a9c5f18bed42cc11e9058025ee2d07c1d97dc5f334c48ff97128bfd2fb1c2f",
-  "notes": "LotUp · RU / EN",
-  "notes_en": "New Quick Purchases screen with offline photo capture and checkout. Each expense is recorded once when the purchase is reviewed.",
-  "version_code": 1060,
-  "notes_ru": "Новый экран быстрых закупок. Фото и данные сохраняются без интернета. Расход создаётся один раз после разбора.",
-  "version": "0.3.54"
+  "apk_url": "https://github.com/WilleyWong/sitecasion-updates/releases/download/v0.3.55/LotUp-0.3.55.apk",
+  "version_code": 1061,
+  "version": "0.3.55",
+  "sha256": "98a7100c488b44aa8995a869595113d170579476f8e2d4eb3dd07f6602e244dd",
+  "notes_ru": "Восстановлена синхронизация через мобильный интернет. Дома LotUp использует NAS напрямую, а вне дома переключается на защищённый домен.",
+  "notes_en": "Restores warehouse sync over mobile data. LotUp connects directly to the NAS at home and switches to the secure domain away from home.",
+  "notes": "LotUp · RU / EN"
 }
