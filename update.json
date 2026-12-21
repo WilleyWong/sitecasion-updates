@@ -1,9 +1,9 @@
 {
-  "version": "0.3.52",
-  "version_code": 1058,
-  "apk_url": "https://github.com/WilleyWong/sitecasion-updates/releases/download/v0.3.52/LotUp-0.3.52.apk",
-  "sha256": "63154649acaacf45e50544f2c254175d0cd9061dca6fb0ad49cae5128bda000d",
+  "apk_url": "https://github.com/WilleyWong/sitecasion-updates/releases/download/v0.3.54/LotUp-0.3.54.apk",
+  "sha256": "69a9c5f18bed42cc11e9058025ee2d07c1d97dc5f334c48ff97128bfd2fb1c2f",
   "notes": "LotUp · RU / EN",
-  "notes_ru": "В «Закупках» камера повторно запускает предпросмотр после сбоя. Карточки, добавленные Вилли, помечаются отдельно от продажи. Для авторазбора нужен обновлённый сервер LotUp и новые версии на обоих телефонах.",
-  "notes_en": "Purchase camera recovery and Willy review badges. Automatic intake requires the updated LotUp server and both phones."
+  "notes_en": "New Quick Purchases screen with offline photo capture and checkout. Each expense is recorded once when the purchase is reviewed.",
+  "version_code": 1060,
+  "notes_ru": "Новый экран быстрых закупок. Фото и данные сохраняются без интернета. Расход создаётся один раз после разбора.",
+  "version": "0.3.54"
 }
