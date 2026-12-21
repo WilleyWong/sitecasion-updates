@@ -1,9 +1,9 @@
 {
-  "apk_url": "https://github.com/WilleyWong/sitecasion-updates/releases/download/v0.3.55/LotUp-0.3.55.apk",
-  "version_code": 1061,
-  "version": "0.3.55",
-  "sha256": "98a7100c488b44aa8995a869595113d170579476f8e2d4eb3dd07f6602e244dd",
-  "notes_ru": "Восстановлена синхронизация через мобильный интернет. Дома LotUp использует NAS напрямую, а вне дома переключается на защищённый домен.",
-  "notes_en": "Restores warehouse sync over mobile data. LotUp connects directly to the NAS at home and switches to the secure domain away from home.",
-  "notes": "LotUp · RU / EN"
+  "apk_url": "https://github.com/WilleyWong/sitecasion-updates/releases/download/v0.3.56/LotUp-0.3.56.apk",
+  "version_code": 1062,
+  "notes": "LotUp · RU / EN",
+  "notes_ru": "Сравнение конфликтующих закупок показывает отличия в сумме, заметке, оплате и других полях. Данные не заменяются автоматически.",
+  "notes_en": "Purchase conflict comparisons now display differences in amounts, notes, payment methods and other fields. No records are automatically overwritten.",
+  "sha256": "5f1bb8c9fb54851c0078e4bcfceef723f972fc21371092e1c2c1315cfe70d3db",
+  "version": "0.3.56"
 }
