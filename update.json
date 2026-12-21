@@ -1,9 +1,9 @@
 {
-  "sha256": "2b95370c7934039f3959cbdf55d22905c41e0bcaf705098cf173559d7e6ba79d",
-  "version_code": 1068,
-  "notes_ru": "Исправлено открытие фотографий из миниатюр быстрых закупок.",
-  "version": "0.3.62",
-  "notes_en": "Fixed opening photos from Quick Purchases thumbnails.",
-  "apk_url": "https://github.com/WilleyWong/sitecasion-updates/releases/download/v0.3.62/LotUp-0.3.62.apk",
-  "notes": "LotUp · RU / EN"
+  "notes": "LotUp · RU / EN",
+  "sha256": "6b0a78bfeacd3071fe34fe09e74eb787e96b3d43d39eae99a9c1f9b73289323f",
+  "apk_url": "https://github.com/WilleyWong/sitecasion-updates/releases/download/v0.3.63/LotUp-0.3.63.apk",
+  "version_code": 1069,
+  "notes_ru": "Обновлён просмотр фото быстрых закупок: большой кадр по центру, тёмный фон и перелистывание свайпом.",
+  "notes_en": "Quick Purchases photos now open in a dark, centered viewer with swipe navigation.",
+  "version": "0.3.63"
 }
