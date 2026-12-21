@@ -1,9 +1,9 @@
 {
-  "notes_en": "Camera previews in all modes preserve the original proportions and show the full frame. Original photos are unchanged.",
-  "version": "0.3.60",
-  "version_code": 1066,
-  "sha256": "965da1f4b2edafc7f6aee090e6530f0f7ac06348070481126ed388755cbbbf16",
+  "sha256": "5a673cbe46a85ed05fa5f9c2b7fa61f6142813f7ed468160f765e07d5265467b",
+  "version": "0.3.61",
+  "notes_en": "Quick Purchases now has a taller viewfinder, overlay controls and a separate details panel. The preview keeps its proportions and originals are unchanged.",
   "notes": "LotUp · RU / EN",
-  "notes_ru": "Видоискатель во всех режимах камеры сохраняет пропорции и показывает кадр целиком. Оригиналы фотографий не изменяются.",
-  "apk_url": "https://github.com/WilleyWong/sitecasion-updates/releases/download/v0.3.60/LotUp-0.3.60.apk"
+  "notes_ru": "Обновлён видоискатель быстрых закупок: миниатюры и затвор поверх кадра, заметка и параметры в нижней панели. Пропорции сохранены, оригиналы фото не меняются.",
+  "version_code": 1067,
+  "apk_url": "https://github.com/WilleyWong/sitecasion-updates/releases/download/v0.3.61/LotUp-0.3.61.apk"
 }
