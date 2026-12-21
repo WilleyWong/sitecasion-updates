@@ -1,9 +1,9 @@
 {
   "notes": "LotUp · RU / EN",
-  "version": "0.3.58",
-  "notes_en": "Unfinished quick purchases remain drafts. Safely recover drafts stuck in sync and open the diagnostic log directly from a conflict.",
-  "notes_ru": "Незавершённые быстрые закупки остаются черновиками. Исправлено безопасное восстановление зависших черновиков. Журнал доступен прямо из окна конфликта.",
-  "sha256": "0b26567cc8e7139baee266562a3369074de9ab652c1115fb081ab104d90fc3a6",
-  "apk_url": "https://github.com/WilleyWong/sitecasion-updates/releases/download/v0.3.58/LotUp-0.3.58.apk",
-  "version_code": 1064
+  "version": "0.3.59",
+  "apk_url": "https://github.com/WilleyWong/sitecasion-updates/releases/download/v0.3.59/LotUp-0.3.59.apk",
+  "version_code": 1065,
+  "notes_ru": "Убрана бегущая полоса при загрузке вкладок. Индикатор синхронизации теперь компактный.",
+  "notes_en": "Removed the sweeping loading bar from tabs and made the sync indicator compact.",
+  "sha256": "f52f4e6adc9581bcfcd8cb20f66e8d0e4a560dbae7c49ac891f3ddf036726ca0"
 }
