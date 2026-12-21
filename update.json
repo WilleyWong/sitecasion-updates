@@ -1,9 +1,9 @@
 {
-  "apk_url": "https://github.com/WilleyWong/sitecasion-updates/releases/download/v0.3.56/LotUp-0.3.56.apk",
-  "version_code": 1062,
-  "notes": "LotUp · RU / EN",
-  "notes_ru": "Сравнение конфликтующих закупок показывает отличия в сумме, заметке, оплате и других полях. Данные не заменяются автоматически.",
-  "notes_en": "Purchase conflict comparisons now display differences in amounts, notes, payment methods and other fields. No records are automatically overwritten.",
-  "sha256": "5f1bb8c9fb54851c0078e4bcfceef723f972fc21371092e1c2c1315cfe70d3db",
-  "version": "0.3.56"
+  "sha256": "2534cf84900f19c1f8a6d8e2077c912a657f1b7a1fd9ebbd7d23ffba9fe72808",
+  "version_code": 1063,
+  "apk_url": "https://github.com/WilleyWong/sitecasion-updates/releases/download/v0.3.57/LotUp-0.3.57.apk",
+  "version": "0.3.57",
+  "notes_ru": "Подтверждённый старый черновик с того же телефона больше не создаёт конфликт, если готовая закупка уже сохранена и ждёт отправки.",
+  "notes_en": "An acknowledged older draft from the same phone no longer creates a conflict when the completed purchase is already saved and queued.",
+  "notes": "LotUp · RU / EN"
 }
