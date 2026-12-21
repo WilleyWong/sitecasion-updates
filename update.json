@@ -1,9 +1,9 @@
 {
-  "sha256": "5a673cbe46a85ed05fa5f9c2b7fa61f6142813f7ed468160f765e07d5265467b",
-  "version": "0.3.61",
-  "notes_en": "Quick Purchases now has a taller viewfinder, overlay controls and a separate details panel. The preview keeps its proportions and originals are unchanged.",
-  "notes": "LotUp · RU / EN",
-  "notes_ru": "Обновлён видоискатель быстрых закупок: миниатюры и затвор поверх кадра, заметка и параметры в нижней панели. Пропорции сохранены, оригиналы фото не меняются.",
-  "version_code": 1067,
-  "apk_url": "https://github.com/WilleyWong/sitecasion-updates/releases/download/v0.3.61/LotUp-0.3.61.apk"
+  "sha256": "2b95370c7934039f3959cbdf55d22905c41e0bcaf705098cf173559d7e6ba79d",
+  "version_code": 1068,
+  "notes_ru": "Исправлено открытие фотографий из миниатюр быстрых закупок.",
+  "version": "0.3.62",
+  "notes_en": "Fixed opening photos from Quick Purchases thumbnails.",
+  "apk_url": "https://github.com/WilleyWong/sitecasion-updates/releases/download/v0.3.62/LotUp-0.3.62.apk",
+  "notes": "LotUp · RU / EN"
 }
