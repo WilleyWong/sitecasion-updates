@@ -1,9 +1,9 @@
 {
+  "notes_en": "Camera previews in all modes preserve the original proportions and show the full frame. Original photos are unchanged.",
+  "version": "0.3.60",
+  "version_code": 1066,
+  "sha256": "965da1f4b2edafc7f6aee090e6530f0f7ac06348070481126ed388755cbbbf16",
   "notes": "LotUp · RU / EN",
-  "version": "0.3.59",
-  "apk_url": "https://github.com/WilleyWong/sitecasion-updates/releases/download/v0.3.59/LotUp-0.3.59.apk",
-  "version_code": 1065,
-  "notes_ru": "Убрана бегущая полоса при загрузке вкладок. Индикатор синхронизации теперь компактный.",
-  "notes_en": "Removed the sweeping loading bar from tabs and made the sync indicator compact.",
-  "sha256": "f52f4e6adc9581bcfcd8cb20f66e8d0e4a560dbae7c49ac891f3ddf036726ca0"
+  "notes_ru": "Видоискатель во всех режимах камеры сохраняет пропорции и показывает кадр целиком. Оригиналы фотографий не изменяются.",
+  "apk_url": "https://github.com/WilleyWong/sitecasion-updates/releases/download/v0.3.60/LotUp-0.3.60.apk"
 }
