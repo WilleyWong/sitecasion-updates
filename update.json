@@ -1,9 +1,9 @@
 {
-  "notes_ru": "Обновлён просмотр фото быстрых закупок: большой кадр по центру, тёмный фон и перелистывание свайпом.",
-  "notes_en": "Quick Purchases photos now open in a dark, centered viewer with swipe navigation.",
-  "sha256": "52cc70eb78d4a7614a6670e616f63dc2c7c85d7aa1429dea7340a493bb92058c",
-  "apk_url": "https://github.com/WilleyWong/sitecasion-updates/releases/download/v0.3.64/LotUp-0.3.64.apk",
-  "version_code": 1070,
   "notes": "LotUp · RU / EN",
-  "version": "0.3.64"
+  "sha256": "56f5497c76493eebd45456091b55c04e18fa50ac1be39e4a3656ea2fef6ddbdb",
+  "apk_url": "https://github.com/WilleyWong/sitecasion-updates/releases/download/v0.3.65/LotUp-0.3.65.apk",
+  "notes_en": "Quick Purchases: scrub photos with previews, swipe through stacked photos, zoom, and undo deletion.",
+  "version": "0.3.65",
+  "notes_ru": "Быстрые закупки: интерактивная шкала с миниатюрой, плавное перелистывание, увеличение и отмена удаления.",
+  "version_code": 1071
 }
