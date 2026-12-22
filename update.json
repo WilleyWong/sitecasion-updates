@@ -1,9 +1,9 @@
 {
+  "apk_url": "https://github.com/WilleyWong/sitecasion-updates/releases/download/v0.3.69/LotUp-0.3.69.apk",
+  "notes_ru": "Быстрые закупки: исправлены обработчики открытия фото, повторное декодирование, ошибки сохранения и удаления; улучшена производительность камеры и синхронизации.",
+  "sha256": "729883d41d7f4f99765b887b603eec86becb32484ab89b628b670f731bd87ee4",
   "notes": "LotUp · RU / EN",
-  "sha256": "6f6a98677cd11dd0994a779b484edb33cf1d1a84efa7a92e1bb10cd629a809ca",
-  "version_code": 1074,
-  "apk_url": "https://github.com/WilleyWong/sitecasion-updates/releases/download/v0.3.68/LotUp-0.3.68.apk",
-  "version": "0.3.68",
-  "notes_ru": "Быстрые закупки: ускорено открытие уже снятых фотографий после запуска, сначала отображается миниатюра, большой снимок загружается отдельно.",
-  "notes_en": "Quick Purchases: faster cold photo viewer opening; preview first, full image loaded separately."
+  "version_code": 1075,
+  "notes_en": "Quick Purchases: repaired photo viewer lifecycle, decode cache, save and deletion recovery; camera and synchronization performance improvements.",
+  "version": "0.3.69"
 }
