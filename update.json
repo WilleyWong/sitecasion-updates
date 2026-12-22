@@ -1,9 +1,9 @@
 {
-  "version_code": 1072,
-  "version": "0.3.66",
-  "notes": "LotUp · RU / EN",
-  "notes_ru": "Исправлено зависание галереи при удалении фото; обновлено оформление нижней панели быстрых закупок.",
-  "sha256": "9bc2cbade599f2390543c031f6a9e0e2ec517d714cdf651ddb8d1a3fb16b2444",
-  "apk_url": "https://github.com/WilleyWong/sitecasion-updates/releases/download/v0.3.66/LotUp-0.3.66.apk",
-  "notes_en": "Fixed gallery deletion freeze and refined the Quick Purchases controls."
+  "version": "0.3.67",
+  "notes_ru": "Быстрые закупки: отзывчивые жесты, последовательное удаление без ожидания, сохранение в фоне и неблокирующее подтверждение закупки.",
+  "sha256": "981672b794473948d586d9ebd4538dae1428ba9c1660aac67c586d4e191f0470",
+  "notes_en": "Quick Purchases: responsive gestures, queued deletions, background form saves and non-blocking confirmation.",
+  "apk_url": "https://github.com/WilleyWong/sitecasion-updates/releases/download/v0.3.67/LotUp-0.3.67.apk",
+  "version_code": 1073,
+  "notes": "LotUp · RU / EN"
 }
