@@ -1,9 +1,9 @@
 {
-  "version": "0.3.67",
-  "notes_ru": "Быстрые закупки: отзывчивые жесты, последовательное удаление без ожидания, сохранение в фоне и неблокирующее подтверждение закупки.",
-  "sha256": "981672b794473948d586d9ebd4538dae1428ba9c1660aac67c586d4e191f0470",
-  "notes_en": "Quick Purchases: responsive gestures, queued deletions, background form saves and non-blocking confirmation.",
-  "apk_url": "https://github.com/WilleyWong/sitecasion-updates/releases/download/v0.3.67/LotUp-0.3.67.apk",
-  "version_code": 1073,
-  "notes": "LotUp · RU / EN"
+  "notes": "LotUp · RU / EN",
+  "sha256": "6f6a98677cd11dd0994a779b484edb33cf1d1a84efa7a92e1bb10cd629a809ca",
+  "version_code": 1074,
+  "apk_url": "https://github.com/WilleyWong/sitecasion-updates/releases/download/v0.3.68/LotUp-0.3.68.apk",
+  "version": "0.3.68",
+  "notes_ru": "Быстрые закупки: ускорено открытие уже снятых фотографий после запуска, сначала отображается миниатюра, большой снимок загружается отдельно.",
+  "notes_en": "Quick Purchases: faster cold photo viewer opening; preview first, full image loaded separately."
 }
