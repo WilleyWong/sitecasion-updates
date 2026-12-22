@@ -1,9 +1,9 @@
 {
-  "apk_url": "https://github.com/WilleyWong/sitecasion-updates/releases/download/v0.3.69/LotUp-0.3.69.apk",
-  "notes_ru": "Быстрые закупки: исправлены обработчики открытия фото, повторное декодирование, ошибки сохранения и удаления; улучшена производительность камеры и синхронизации.",
-  "sha256": "729883d41d7f4f99765b887b603eec86becb32484ab89b628b670f731bd87ee4",
   "notes": "LotUp · RU / EN",
-  "version_code": 1075,
-  "notes_en": "Quick Purchases: repaired photo viewer lifecycle, decode cache, save and deletion recovery; camera and synchronization performance improvements.",
-  "version": "0.3.69"
+  "version": "0.3.70",
+  "version_code": 1076,
+  "notes_en": "Quick Purchases: fixed the runtime registration of the photo viewer event (on_album_change).",
+  "notes_ru": "Быстрые закупки: исправлена регистрация события просмотра фото (on_album_change).",
+  "sha256": "18229ff034afbd0b272009ca663c69b6698644878a7314bf5a47e42981f06459",
+  "apk_url": "https://github.com/WilleyWong/sitecasion-updates/releases/download/v0.3.70/LotUp-0.3.70.apk"
 }
