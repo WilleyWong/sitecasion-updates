@@ -1,9 +1,9 @@
 {
-  "apk_url": "https://github.com/WilleyWong/sitecasion-updates/releases/download/v0.3.72/LotUp-0.3.72.apk",
+  "notes_ru": "Исправлено перекрытие кнопки продажи системной навигацией Android; компактнее список и форма, полноэкранный просмотр фото и безопасное управление фото.",
+  "notes_en": "Fixed Android navigation overlap on sale; lighter compact list and sale sheet, fullscreen photo inspection and safer photo management.",
+  "version_code": 1079,
   "notes": "LotUp · RU / EN",
-  "notes_ru": "Склад: переработаны карточки товаров, фильтры и сортировка. Единые анимации панелей, выбора и подтверждения успешных операций.",
-  "version": "0.3.72",
-  "version_code": 1078,
-  "notes_en": "Stock: redesigned item details, filters and sorting. Consistent sheet, selection and success feedback animations.",
-  "sha256": "44f7866c4f70b9dc437c14e9a73492b7bd6facc823d6e5f0cc55c8e20e4130ad"
+  "apk_url": "https://github.com/WilleyWong/sitecasion-updates/releases/download/v0.3.73/LotUp-0.3.73.apk",
+  "sha256": "3e660a93a54d80150dff4cfcfcbf7510aa696e401710d9a3d3f1819c25f5b4ba",
+  "version": "0.3.73"
 }
