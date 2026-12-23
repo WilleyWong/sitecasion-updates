@@ -1,9 +1,9 @@
 {
-  "notes_ru": "Склад: компактный список, поиск, вкладки статусов и быстрая продажа с суммой, способом оплаты, датой и площадкой.",
-  "version_code": 1077,
-  "version": "0.3.71",
-  "apk_url": "https://github.com/WilleyWong/sitecasion-updates/releases/download/v0.3.71/LotUp-0.3.71.apk",
-  "notes_en": "Stock: compact list, search, status tabs and fast sale with price, payment method, date and platform.",
+  "apk_url": "https://github.com/WilleyWong/sitecasion-updates/releases/download/v0.3.72/LotUp-0.3.72.apk",
   "notes": "LotUp · RU / EN",
-  "sha256": "ff907b6973206dd5b6d7162362158b8d5d4129f8c25b7d5942b99a2b15cb31f7"
+  "notes_ru": "Склад: переработаны карточки товаров, фильтры и сортировка. Единые анимации панелей, выбора и подтверждения успешных операций.",
+  "version": "0.3.72",
+  "version_code": 1078,
+  "notes_en": "Stock: redesigned item details, filters and sorting. Consistent sheet, selection and success feedback animations.",
+  "sha256": "44f7866c4f70b9dc437c14e9a73492b7bd6facc823d6e5f0cc55c8e20e4130ad"
 }
