@@ -1,9 +1,9 @@
 {
+  "notes_ru": "Склад: компактный список, поиск, вкладки статусов и быстрая продажа с суммой, способом оплаты, датой и площадкой.",
+  "version_code": 1077,
+  "version": "0.3.71",
+  "apk_url": "https://github.com/WilleyWong/sitecasion-updates/releases/download/v0.3.71/LotUp-0.3.71.apk",
+  "notes_en": "Stock: compact list, search, status tabs and fast sale with price, payment method, date and platform.",
   "notes": "LotUp · RU / EN",
-  "version": "0.3.70",
-  "version_code": 1076,
-  "notes_en": "Quick Purchases: fixed the runtime registration of the photo viewer event (on_album_change).",
-  "notes_ru": "Быстрые закупки: исправлена регистрация события просмотра фото (on_album_change).",
-  "sha256": "18229ff034afbd0b272009ca663c69b6698644878a7314bf5a47e42981f06459",
-  "apk_url": "https://github.com/WilleyWong/sitecasion-updates/releases/download/v0.3.70/LotUp-0.3.70.apk"
+  "sha256": "ff907b6973206dd5b6d7162362158b8d5d4129f8c25b7d5942b99a2b15cb31f7"
 }
